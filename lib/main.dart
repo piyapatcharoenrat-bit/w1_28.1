@@ -575,7 +575,7 @@ class TikTokPage extends StatelessWidget {
                         ),
                       ),
                     ),
-                    _buildStatColumn("828.1 K", "ผู้ติดตาม"),
+                    _buildStatColumn("728.1 K", "ผู้ติดตาม"),
                     Container(
                       height: 45,
                       width: 1,
